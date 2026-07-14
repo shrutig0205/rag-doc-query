@@ -223,3 +223,5 @@ python backend/main.py  # Check console output
 ## 📄 License
 
 MIT License - Open source and free to use, modify, and distribute.
+=======
+
